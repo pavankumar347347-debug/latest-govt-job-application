@@ -1,0 +1,114 @@
+ll̥ō<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GovtJob All — discover government job notifications, deadlines and official application links in one place.">
+  <title>GovtJob All | Government Jobs, One Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GovtJob All home">
+      <span class="brand-mark">G</span><span>GovtJob <b>All</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#latest">Latest Jobs</a><a href="#categories">Categories</a><a href="#how">How it works</a>
+    </nav>
+    <a class="header-cta" href="#latest">Explore jobs <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR CAREER. YOUR FUTURE.</div>
+        <h1>Your government<br><em>career starts here.</em></h1>
+        <p>Find verified job notifications, important dates and official application links — all in one simple place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#latest">Find jobs <span>→</span></a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✓</span> Clear information · Official links · Easy search</div>
+      </div>
+      <div class="hero-note"><span>01</span><div><b>One destination</b><small>For your next opportunity</small></div></div>
+    </section>
+
+    <section class="search-wrap" aria-label="Search jobs">
+      <div class="search-box">
+        <div class="search-label">SEARCH OPPORTUNITIES</div>
+        <div class="search-row">
+          <label class="search-input"><span>⌕</span><input id="searchInput" type="search" placeholder="Job title, department or qualification..." aria-label="Search jobs"></label>
+          <select id="stateFilter" aria-label="Filter by state">
+            <option value="all">All locations</option><option value="Central">Central Govt</option><option value="Telangana">Telangana</option><option value="Andhra Pradesh">Andhra Pradesh</option>
+          </select>
+          <button class="btn btn-primary search-button" id="searchButton">Search jobs <span>→</span></button>
+        </div>
+        <div class="popular-searches"><span>Popular:</span><button data-query="Police">Police</button><button data-query="Bank">Bank</button><button data-query="Railway">Railway</button><button data-query="Graduate">Graduate</button></div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="stat"><strong>01</strong><span>Search in one place</span></div>
+      <div class="stat"><strong>02</strong><span>Check eligibility details</span></div>
+      <div class="stat"><strong>03</strong><span>Apply on official websites</span></div>
+      <div class="stat stat-note"><span class="stat-star">✳</span><span>Stay informed.<br><b>Move forward.</b></span></div>
+    </section>
+
+    <section class="section jobs-section" id="latest">
+      <div class="section-heading">
+        <div><div class="eyebrow dark-eyebrow">OPPORTUNITIES FOR YOU</div><h2>Explore latest <em>jobs.</em></h2><p>Browse sample listings and use official portals to verify current vacancies.</p></div>
+        <span class="results-count" id="resultsCount">6 opportunities</span>
+      </div>
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-category="All">All jobs</button>
+        <button class="tab" data-category="Police">Police</button>
+        <button class="tab" data-category="Banking">Banking</button>
+        <button class="tab" data-category="Railway">Railway</button>
+        <button class="tab" data-category="Teaching">Teaching</button>
+        <button class="tab" data-category="Other">Other</button>
+      </div>
+      <div class="job-grid" id="jobGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><div>⌕</div><h3>No matching jobs found</h3><p>Try another keyword or select a different category.</p><button class="btn btn-outline" id="resetButton">Reset filters</button></div>
+      <p class="demo-notice">Demo content: vacancies and dates below are examples, not live notifications. Always confirm details in the official notification before applying.</p>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="section section-heading category-heading"><div><div class="eyebrow">FIND YOUR PATH</div><h2>Jobs by <em>category.</em></h2></div><p>Choose an area and discover the opportunities that match your goals.</p></div>
+      <div class="category-grid">
+        <button class="category-card" data-pick="Police"><span class="category-icon">★</span><b>Police & Defence</b><small>Constable · SI · Defence</small><span class="card-arrow">↗</span></button>
+        <button class="category-card" data-pick="Banking"><span class="category-icon">▤</span><b>Banking & Finance</b><small>PO · Clerk · Assistant</small><span class="card-arrow">↗</span></button>
+        <button class="category-card" data-pick="Railway"><span class="category-icon">▰</span><b>Railway</b><small>RRB · Group D · NTPC</small><span class="card-arrow">↗</span></button>
+        <button class="category-card" data-pick="Teaching"><span class="category-icon">✎</span><b>Teaching & Education</b><small>Teacher · Lecturer · Faculty</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="how-copy"><div class="eyebrow dark-eyebrow">SIMPLE. CLEAR. USEFUL.</div><h2>Three steps to<br><em>your next move.</em></h2><p>GovtJob All helps you find opportunities and reach the official source without confusion.</p></div>
+      <div class="steps">
+        <div class="step"><span>01</span><div><b>Discover</b><p>Search by job name, department, category or location.</p></div></div>
+        <div class="step"><span>02</span><div><b>Check details</b><p>Read the official notification for eligibility, dates and fees.</p></div></div>
+        <div class="step"><span>03</span><div><b>Apply safely</b><p>Continue to the recruiting organisation's official website.</p></div></div>
+      </div>
+    </section>
+
+    <section class="official-strip">
+      <div><div class="eyebrow">TRUST THE SOURCE</div><h2>Always apply through<br><em>official portals.</em></h2></div>
+      <div class="portal-links">
+        <a href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer">UPSC <span>↗</span></a>
+        <a href="https://ssc.gov.in/" target="_blank" rel="noopener noreferrer">SSC <span>↗</span></a>
+        <a href="https://www.tgpsc.gov.in/" target="_blank" rel="noopener noreferrer">TGPSC <span>↗</span></a>
+        <a href="https://indianrailways.gov.in/" target="_blank" rel="noopener noreferrer">Indian Railways <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>GovtJob <b>All</b></span></a><p>Helping you find your next opportunity.</p><small>© <span id="year"></span> GovtJob All. Independent job-information platform concept.</small></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
